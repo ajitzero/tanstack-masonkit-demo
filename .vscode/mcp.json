@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "ns-edge": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@nativescript/edge-cli@1.2.0",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "edge-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app/start.ts",
+  "dependencies": {
+    "@nativescript/core": "9.2.0-next.7",
+    "@nativescript-community/react": "19.0.0",
+    "@triniwiz/nativescript-masonkit": "1.0.0-beta.133",
+    "dominative": "0.1.3",
+    "react": "19.1.10",
+    "react-reconciler": "0.32.0",
+    "undom-ng": "1.1.2",
+    "@tanstack/react-router": "npm:@nativescript/tanstack-native@1.0.0",
+    "react-dom": "19.1.10"
+  },
+  "devDependencies": {
+    "@nativescript/android": "9.1.3-next.2026-12-09-48241717110",
+    "@nativescript/ios": "9.1.2-next.2026-12-09-48370239518",
+    "@nativescript/types": "9.1.4",
+    "@nativescript/vite": "8.4.0-next.3",
+    "typescript": "~6.0.0",
+    "vite": "8.4.3",
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.10"
+  },
+  "overrides": {
+    "@nativescript-community/react": {
+      "@nativescript/core": "$@nativescript/core"
+    },
+    "@tanstack/react-router": {
+      "@nativescript/core": "$@nativescript/core"
+    },
+    "dominative": {
+      "@nativescript/core": "$@nativescript/core"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+/* The neutral action of a list row — Select, beside Restore and Delete. */
+.row-action-plain {
+  background-color: #eef2f7;
+}
+
+.row-action-plain .row-action-text {
+  color: #0f172a;
+}
+
+.ns-dark .row-action-plain {
+  background-color: #1e2633;
+}
+
+.ns-dark .row-action-plain .row-action-text {
+  color: #f1f5f9;
+}

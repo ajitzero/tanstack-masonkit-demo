@@ -1,0 +1,298 @@
+/* The tools tab and the trash: a standard list, with the trash field above it on the tools page. */
+.empty-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px 20px;
+  gap: 20px;
+  background-color: #f5f6f8;
+}
+
+/* The middle of the page, where an empty state sits whatever else the page holds. */
+.empty-fill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+/* A list page: the list scrolls, and the bar for a selection sits under it. */
+.list-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f5f6f8;
+}
+
+.list-scroll {
+  flex-grow: 1;
+  flex-shrink: 1;
+  width: 100%;
+}
+
+.list-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 12px 20px;
+  background-color: #ffffff;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: #e5e7eb;
+}
+
+/* A row: full width, tappable, with the action it can take at its edge. */
+.list-row {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.list-row-selected {
+  background-color: #f1f5f9;
+}
+
+.row-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-grow: 1;
+  flex-shrink: 1;
+  padding: 14px 8px 14px 18px;
+}
+
+.row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-shrink: 1;
+}
+
+.row-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.row-detail {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* The chevron that opens a row's actions. */
+.row-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  flex-shrink: 0;
+}
+
+.row-more-close {
+  font-size: 20px;
+  color: #94a3b8;
+}
+
+.row-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+}
+
+.row-action-lead {
+  background-color: #059669;
+}
+
+.row-action-trail {
+  background-color: #dc2626;
+}
+
+.row-action-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* The tick of a row in selection mode. */
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #cbd5e1;
+  background-color: #ffffff;
+}
+
+.checkbox-checked {
+  background-color: #059669;
+  border-color: #059669;
+}
+
+.checkbox-mark {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* A form page: labelled fields, and the way to save or delete. */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.form-input {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #cbd5e1;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.form-input-multiline {
+  height: 120px;
+}
+
+.form-error {
+  font-size: 14px;
+  color: #b91c1c;
+}
+
+.form-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* The question the browser asks before a destructive action; a phone asks with its own dialog. */
+.confirm-message {
+  margin: 0 0 12px 0;
+  padding: 0 12px;
+  font-size: 15px;
+  line-height: 21px;
+  color: #475569;
+}
+
+/* Deleting a tool is destructive, so it doesn't wear the app's green. */
+.button-danger {
+  background-color: #dc2626;
+}
+
+.button-quiet {
+  background-color: #eef2f7;
+}
+
+.button-quiet .button-text {
+  color: #0f172a;
+}
+
+/* The chevron that points into the page a field opens. */
+.field-chevron.field-chevron-right {
+  margin-bottom: 0;
+  margin-right: 2px;
+  transform: rotate(-45deg);
+}
+
+.ns-dark .empty-page,
+.ns-dark .list-page {
+  background-color: #0b0f17;
+}
+
+.ns-dark .list-bar {
+  background-color: #111722;
+  border-top-color: #1f2633;
+}
+
+.ns-dark .list-row-selected {
+  background-color: #141a25;
+}
+
+.ns-dark .row-title {
+  color: #f1f5f9;
+}
+
+.ns-dark .row-detail {
+  color: #8591a5;
+}
+
+.ns-dark .row-more-close {
+  color: #64748b;
+}
+
+.ns-dark .checkbox {
+  background-color: #141a25;
+  border-color: #334155;
+}
+
+.ns-dark .checkbox-checked {
+  background-color: #34d399;
+  border-color: #34d399;
+}
+
+.ns-dark .checkbox-mark {
+  color: #0b0f17;
+}
+
+.ns-dark .form-label {
+  color: #f1f5f9;
+}
+
+.ns-dark .form-input {
+  background-color: #141a25;
+  border-color: #334155;
+  color: #f1f5f9;
+  placeholder-color: #6b7587;
+}
+
+.ns-dark .form-error {
+  color: #fca5a5;
+}
+
+.ns-dark .confirm-message {
+  color: #a3adbd;
+}
+
+.ns-dark .button-danger {
+  background-color: #b91c1c;
+}
+
+.ns-dark .button-quiet {
+  background-color: #1e2633;
+}
+
+.ns-dark .button-quiet .button-text {
+  color: #f1f5f9;
+}

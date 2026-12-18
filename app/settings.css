@@ -1,0 +1,214 @@
+/* A group keeps its children inside its rounded corners. */
+.panel {
+  overflow: hidden;
+}
+
+/* The group's heading, in the body's own size and lined up with the labels inside the panel below it:
+   the panel's border and the field's padding. */
+.group-title {
+  margin: 0 0 0 19px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* The gear in the browser's header, the twin of the phone's Settings action item. */
+.icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  color: #475569;
+  text-decoration: none;
+}
+
+.icon-button-active {
+  background-color: #eef2f7;
+  color: #0f172a;
+}
+
+.icon-glyph {
+  font-size: 18px;
+  line-height: 20px;
+}
+
+/* A settings field: its label, and the value it holds. Tapping it opens the choices at the value itself. */
+.field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 18px;
+}
+
+.field-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.field-value {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 1;
+}
+
+.field-text {
+  font-size: 15px;
+  color: #64748b;
+}
+
+/* The chevron that marks a field as opening a list: painted on a phone, a turned corner in a browser. */
+.field-chevron-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.field-chevron {
+  display: block;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  margin-bottom: 3px;
+  border-right-width: 1.5px;
+  border-right-style: solid;
+  border-right-color: #94a3b8;
+  border-bottom-width: 1.5px;
+  border-bottom-style: solid;
+  border-bottom-color: #94a3b8;
+  transform: rotate(45deg);
+}
+
+.field-disabled {
+  opacity: 0.4;
+}
+
+.divider {
+  height: 1px;
+  margin: 0 18px;
+  background-color: #eef2f7;
+}
+
+/* The browser's stand-in for the platform's choice menu. */
+.menu-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(15, 23, 42, 0.45);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 240px;
+  padding: 10px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e2e8f0;
+}
+
+.menu-title {
+  margin: 0 0 4px 0;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.menu-option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-option-active {
+  background-color: #eef2f7;
+}
+
+.option-label {
+  font-size: 15px;
+  color: #334155;
+}
+
+.option-label-active {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.option-check {
+  font-size: 15px;
+  font-weight: 700;
+  color: #059669;
+}
+
+.ns-dark .group-title {
+  color: #f1f5f9;
+}
+
+.ns-dark .icon-button {
+  color: #a3adbd;
+}
+
+.ns-dark .icon-button-active {
+  background-color: #1e2633;
+  color: #f1f5f9;
+}
+
+.ns-dark .field-label {
+  color: #f1f5f9;
+}
+
+.ns-dark .field-text {
+  color: #8591a5;
+}
+
+.ns-dark .field-chevron {
+  border-right-color: #64748b;
+  border-bottom-color: #64748b;
+}
+
+.ns-dark .divider {
+  background-color: #1f2633;
+}
+
+.ns-dark .menu {
+  background-color: #141a25;
+  border-color: #232b3a;
+}
+
+.ns-dark .menu-title {
+  color: #8591a5;
+}
+
+.ns-dark .menu-option-active {
+  background-color: #1e2633;
+}
+
+.ns-dark .option-label {
+  color: #cbd5e1;
+}
+
+.ns-dark .option-label-active {
+  color: #f1f5f9;
+}
+
+.ns-dark .option-check {
+  color: #34d399;
+}
